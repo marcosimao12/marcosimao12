@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Marco</h1>
 <h3 align="center">I’m currently studying and working</h3>
-<img align= "right alt="Coding" with="500" src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExMDNodzA1aWkzbjlqbWlpZzFiYnZ2ZjR1c283cnlyamVpZW1uaGV4ayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Vfhj19PusenfO/giphy.gif">
+<img align= "right alt="Coding" with="500">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=marcosimao12&label=Profile%20views&color=0e75b6&style=flat" alt="marcosimao12" /> </p>
 
