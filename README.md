@@ -27,6 +27,8 @@ I build and support business solutions on SAP S/4HANA, and I'm now studying AI a
 
 ## GitHub activity
 
+![Most used languages](https://github-stats-extended.vercel.app/api/top-langs/?username=marcosimao12&theme=dracula&layout=compact)
+
 ![3D contribution graph](./profile-3d-contrib/profile-night-rainbow.svg)
 
 <picture>
