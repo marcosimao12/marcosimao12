@@ -25,6 +25,15 @@ I build and support business solutions on SAP S/4HANA, and I'm now studying AI a
 - [FCA language](https://github.com/marcosimao12/PL-Analisadores_lexicos_sintaticos_e_linguagem_apropriada): lexer, grammar and evaluator (Python)
 - [Automata and regular expressions](https://github.com/marcosimao12/Afd_afnd_expressao_regular): recognisers for regular languages (Python)
 
+## GitHub activity
+
+![3D contribution graph](./profile-3d-contrib/profile-night-rainbow.svg)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./snake/snake-dark.svg">
+  <img alt="Snake eating my contributions" src="./snake/snake.svg">
+</picture>
+
 ## Outside code
 
 📷 Photography · 🏃 Sports
